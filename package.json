@@ -39,7 +39,7 @@
     "testing"
   ],
   "engines": {
-    "node": ">=18"
+    "node": ">=22"
   },
   "devDependencies": {
     "@types/node": "^26.2.0",
